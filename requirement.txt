@@ -1,0 +1,5 @@
+google-genai
+streamlit
+pandas
+mysql-connection-python
+sentence-transformers
