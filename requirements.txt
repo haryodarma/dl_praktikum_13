@@ -1,5 +1,4 @@
 google-genai
 streamlit
-pandas
 mysql-connector-python
 sentence-transformers
