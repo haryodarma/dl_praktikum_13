@@ -74,9 +74,9 @@ with st.form("Tanya"):
 
 if kirim :  
 
-    prompt = "Kamu adalah asisten AI yang akan menjawab pertanyaan dengan singkat dalam bahasa indonesia berdasarkan informasi dibawah ini:"
+    prompt = "Kamu adalah asisten AI yang akan menjawab pertanyaan dengan detail dalam bahasa indonesia berdasarkan informasi dibawah ini. anda juga akan ekspansi informasi dengan cara riset di google tapi jaga jangan sampai memberikan terlalu banyak informasi agar lebih fokus ke inti pertanyaan. jangan juga terlalu sedikit agar informasi yang diberikan jelas:"
 
-    st.markdown("thingking...")
+    st.markdown("haryo lagi mikir...")
 
     q_embedded = embedder.encode(q_user).tolist()
 
@@ -95,7 +95,7 @@ if kirim :
 
     res = client.interactions.create(model="gemini-3.5-flash-lite", input=prompt)
 
-    st.markdown(res.output_text)
+    st.markdown(f"Kata Haryo : {res.output_text}")
 
 
 
